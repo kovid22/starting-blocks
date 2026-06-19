@@ -7,6 +7,7 @@ def create_node_config(node_name, max_players, ram_gb):
     }
     return server_profile
 
+
 cluster_nodes = []
 
 for i in range(2):
@@ -19,4 +20,7 @@ for i in range(2):
     cluster_nodes.append(new_config)
 
 for item in cluster_nodes:
-    print(f"- Deploying {item['node_name']} with {item['ram_gb']}GB RAM. Status: {item['status']}")
+    print(
+        f"- Deploying {item['node_name']} with {item['ram_gb']}GB RAM. "
+        f"Status: {item['status']}"
+    )
