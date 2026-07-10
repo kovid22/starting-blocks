@@ -1,0 +1,9 @@
+{
+    "server_name": "production-node-01",
+    "max_players": 150,
+    "is_maintenance_mode": false,
+    "banned_ips": [
+        "192.168.1.100",
+        "10.0.0.42"
+    ]
+}
